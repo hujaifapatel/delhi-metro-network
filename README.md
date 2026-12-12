@@ -2,6 +2,8 @@
 
 An unofficial Delhi Metro map and route planner. It installs on phones and laptops and works offline.
 
+**Live app:** https://hujaifapatel.github.io/delhi-metro-network/
+
 - Real track layout for every open line, plus Rapid Metro Gurgaon and the Noida Aqua Line
 - Routes with changes, estimated time and DMRC fare
 - Station search in English and Hindi, including older station names
